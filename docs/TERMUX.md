@@ -1,5 +1,7 @@
 # IleStoi.pl na Termuxie (Samsung Android)
 
+> [Archiwalny audyt S22 z 14.11.2026](https://github.com/MichalMatu/ilestoi/blob/archive/2026-12-16/pr-40-s22-docs/docs/checkpoints/2026-11-14-s22-wreckscanner-final-audit.md) opisuje ówczesny stan usług, nazw WreckScanner i kopii. Nie potwierdza obecnego stanu backupu. Przed migracją zweryfikuj świeżą kopię SQLite oraz publicznych i prywatnych zdjęć.
+
 Stan operacyjny: 29.10.2026, po migracji startu na `runit`.
 Katalog produkcyjny: `~/WreckScanner/WreckScanner`; zatwierdzona produkcja
 odzwierciedlona przez `main` (zamiast wycofanej gałęzi `work/dirty`). Python Termuxa 3.14, poza macierzą CI 3.11/3.13.

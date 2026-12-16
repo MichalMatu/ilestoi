@@ -1,5 +1,27 @@
 # Start I Utrzymanie
 
+## Próba migracji do PocketHost na A8
+
+1. W PocketHost wybierz **Add project → Import from GitHub**, repozytorium
+   `MichalMatu/ilestoi`, gałąź `main` i katalog `/`. Zapisz SHA użytego
+   kandydata. Typ: Python; plik startowy: `server.py`; zależności:
+   `requirements.txt`. Skrypty npm z katalogu głównego służą do kontroli
+   frontendu, nie do budowania aplikacji.
+2. Użyj profilu Debian ARM64 PocketHost i osobnego projektu testowego.
+   Zostaw przydzielony port. Aplikacja używa `WRECKSCANNER_HOST`,
+   `WRECKSCANNER_PORT` i endpointu gotowości `/api/health/ready`.
+3. Próbę wykonaj na spójnym snapshotcie SQLite oraz kopiach
+   `zdjecia_terenowe/` i `prywatne_zdjecia/`. Nie importuj danych ani
+   haseł przez GitHub i nie podpinaj produkcyjnych ścieżek do próbnej
+   instancji. Sprawdź mapę, zdjęcia publiczne i obsługę prywatnych danych.
+4. Zdrowie procesu (`/api/health/live`) i gotowość (`/api/health/ready`)
+   nie zastępują próby odtworzenia danych ani sprawdzenia zdjęć. Domena
+   zostaje na dotychczasowym hoście do osobnego, uzgodnionego przełączenia
+   z końcową synchronizacją i drogą powrotu.
+
+Aktualizacja narzędzi, testów i dokumentacji na GitHubie przed migracją nie
+wdraża niczego na S22 ani A8. Wersję uruchomioną weryfikuj na danym hoście.
+
 ## Runtime I Instalacja
 
 - Python `3.11-3.13` (CI sprawdza 3.11 i 3.13),

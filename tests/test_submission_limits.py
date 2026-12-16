@@ -78,7 +78,6 @@ class PendingSubmissionLimitTests(unittest.TestCase):
             self.assertEqual(usage["items"], 1)
             self.assertEqual(usage["bytes"], 10)
 
-
     def test_uses_read_only_sqlite_projection_for_drafts_and_pending(self):
         with TemporaryDirectory() as tmp:
             root = Path(tmp)
